@@ -2,7 +2,6 @@ use std::ffi::c_int;
 use std::sync::Arc;
 
 use crate::x11::xlib::{self, XEvent, XGenericEventCookie};
-
 use crate::xdisplay::XConnection;
 
 /// XEvents of type GenericEvent store their actual data in an XGenericEventCookie data structure.

@@ -3,10 +3,9 @@ use std::ffi::CStr;
 use std::sync::Arc;
 use std::{fmt, mem, ptr};
 
-use crate::x11::xlib::{XIMCallback, XIMPreeditCaretCallbackStruct, XIMPreeditDrawCallbackStruct};
-
 use super::input_method::{InputMethod, Style, XIMStyle};
 use super::{ImeEvent, ImeEventSender, ffi, util};
+use crate::x11::xlib::{XIMCallback, XIMPreeditCaretCallbackStruct, XIMPreeditDrawCallbackStruct};
 use crate::xdisplay::{XConnection, XError};
 
 /// IME creation error.
